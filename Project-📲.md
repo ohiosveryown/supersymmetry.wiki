@@ -1,6 +1,6 @@
 **2020-01-01**
 - _Entry:_ The Oculus
-- _Architect:_ Santiago Calatrava
+- _Architect:_ [Santiago Calatrava](calatrava.com)
 - _Src:_ [The New Yorker](https://www.newyorker.com/culture/cultural-comment/the-best-part-of-calatravas-oculus)
 
 **2020-02-01**
