@@ -1,1 +1,9 @@
-Just project things
+**2020-01-01**
+- _Entry:_ The Oculus
+- _Architect:_ Santiago Calatrava
+- _Src:_ [The New Yorker](https://www.newyorker.com/culture/cultural-comment/the-best-part-of-calatravas-oculus)
+
+**2020-02-01**
+- _Entry_ Mailchimp Atlanta
+- _Architect:_ [ASD | SKY](https://www.asdsky.com/#/mailchimp/)
+- _Src:_ [Home World Design](https://homeworlddesign.com/mailchimp-offices-atlanta-asd-sky/)
