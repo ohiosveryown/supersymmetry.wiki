@@ -14,5 +14,5 @@
   - [25 IG](https://www.archdaily.com/793479/25-architecture-instagram-feeds-to-follow-now-part-iv)
 - [Hastings](https://www.hastingsarchitecture.com/project/the-eastland/)
 - https://www.wood.no/prosjekter/hellerudveien
-- http://www.g-a.co.nz/projects/sefton-ave-2/
-– https://enso.readymag.com/architects-own-houses/5/
+- http://www.g-a.co.nz/projects/sefton-ave-2
+– https://enso.readymag.com/architects-own-houses/5
