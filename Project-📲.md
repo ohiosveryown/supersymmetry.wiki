@@ -15,4 +15,4 @@
 - https://www.hastingsarchitecture.com/project/the-eastland
 - https://www.wood.no/prosjekter/hellerudveien
 – https://enso.readymag.com/architects-own-houses
-- https://www.g-a.co.nz/projects/sefton-ave-2
+- http://www.g-a.co.nz/projects/sefton-ave-2
