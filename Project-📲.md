@@ -16,3 +16,4 @@
 - https://www.wood.no/prosjekter/hellerudveien
 – https://enso.readymag.com/architects-own-houses
 - http://www.g-a.co.nz/projects/sefton-ave-2
+- https://www.nytimes.com/2019/08/15/t-magazine/tropical-brutalism.html
