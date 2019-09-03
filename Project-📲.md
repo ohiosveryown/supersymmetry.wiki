@@ -17,3 +17,4 @@
 – https://enso.readymag.com/architects-own-houses
 - http://www.g-a.co.nz/projects/sefton-ave-2
 - https://www.nytimes.com/2019/08/15/t-magazine/tropical-brutalism.html
+- https://www.oodihelsinki.fi/en/helsinki-central-library-oodi-chosen-as-the-best-new-public-library-in-the-world/
